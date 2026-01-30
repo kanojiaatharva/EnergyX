@@ -1,0 +1,5 @@
+{
+  "name": "Energy-X Analyzer",
+  "description": "A smart energy consumption analyzer prototype that monitors usage, predicts demand, and provides AI-driven recommendations for sustainability.",
+  "requestFramePermissions": []
+}
